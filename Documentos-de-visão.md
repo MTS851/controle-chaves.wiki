@@ -17,9 +17,9 @@ A forma como se dá o controle e gestão da vida acadêmica dos docentes, princi
 Nosso projeto visa solucionar este problema por meio da informatização do sistema de identificação dos alunos e notificação dos pais.
 2.2 Instrução do problema
 
-|O problema seria | PROBLEMA |
+|O problema seria | dificuldade de controlar entrega/posse das chaves |
 |----------------|----------|
-|**Que afeta**|AFETA...|
-|**Cujo impacto é**|IMPACTO...|
-|**E uma boa solução seria**|SOLUÇÃO...|
+|**Que afeta**|servidores e alunos|
+|**Cujo impacto é**|a limpeza dos lab's e aulas|
+|**E uma boa solução seria**|uma aplicação web para o cadastro das entregas e posse das chaves|
 
