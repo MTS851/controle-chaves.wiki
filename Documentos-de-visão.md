@@ -35,8 +35,8 @@ Nosso projeto visa solucionar este problema por meio da informatização do sist
 
 |Nome | Descrição | Responsabilidade |
 |----------------|----------|----------------|
-|**That**|atualização de uma ferramenta para o controle da vida acadêmica dos alunos|
-|**o(a)**|Escola X é uma aplicação web|
+|**Equipe de desenvolvimento**|Estudantes da Universidade de Brasília da disciplina de MDS.|Desenvolver e implementar software. |
+|**Equipe de Gestão de Projeto**|Estudantes da Universidade de Brasília da disciplina de GPP.| Gerir o desenvolvimento do produto identificando o problema e apontando caminhos e soluções. ||
 |**That**|faz o controle e informatiza a vida acadêmica dos alunos mantendo os responsáveis ​​conscientes e aumentando o controle da direção|
 |**diferente fazer**| método tradicional feito manualmente e do aplicativo Acadêmico Total Pais e Filhos |
 |**nosso produto**| é uma alternativa gratuita e funcional para o problema existente. |
