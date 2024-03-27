@@ -39,3 +39,8 @@ Nosso projeto visa solucionar este problema por meio da informatização do sist
 |**Equipe de Gestão de Projeto**|Estudantes do instituto federal do piauí campus angical IFPI.| Gerir o desenvolvimento da aplicação e identificando o problema e apontando caminhos e soluções. ||
 |**Usuários**|Servidores e alunos do IFPI. |receber e entregar as chaves com o monitoramento da aplicação. |
 
+## 3.2 Principais necessidades da parte interessada
+|Necessidade|Prioridade|Interesses|Solução atual|Proposta de solução|
+|----------------|----------|----------------|----------------|----------------|
+|Resolver o problema de controle das chaves| Alta| Manter o controle diário de quem pegou e com quem está as chaves. |Método manual e ineficiente onde não temos controle sobre o paradeiro das chaves e quem é o portador delas. | desenvolver uma aplicação para monitorar o paradeiro das chaves, e quem são os seus portadores até então.
+|Monitorar em tempo real as chaves e seus portadores| Alta| saber com quem está as chaves das salas|perguntar de boca em baco "onde está as chaves" e ir até a guarita para buscar informações das chaves ou pega-las lá mesmo| criar uma aplicação que diga exatamente com quem está as chaves dos lab's|
