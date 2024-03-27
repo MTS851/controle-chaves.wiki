@@ -16,7 +16,7 @@ Nosso projeto visa solucionar este problema por meio da informatização do sist
 |O problema seria | dificuldade de controlar entrega/posse das chaves |
 |----------------|----------|
 |**Que afeta**|servidores e alunos|
-|**Cujo impacto é**|a limpeza dos lab's e aulas|
+|**Cujo impacto é**|a limpeza dos lab's, dificuldade para as aulas caso não tenha as chaves para abrir as salas ou lab's,segurança dos lab's e objetos pertencentes ao mesmo, os responsáveis arcaram com as consequências dos sumiços de chaves, ou objetos pertencentes as salas e lab's|
 |**E uma boa solução seria**|uma aplicação web para o cadastro das entregas e posse das chaves|
 
 ## 2.3 Instruções de posição do produto
