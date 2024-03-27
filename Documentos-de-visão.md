@@ -1,16 +1,15 @@
 ## 1. Introdução
 ## 1.1 Propósito
-Este documento tem como objetivo definir e organizar as características sobre o desenvolvimento da solução Escola X.
+Este documento tem como objetivo definir e organizar as características sobre o desenvolvimento do controle das chaves do IFPI.
 ## 1.2 Escopo do projeto
 Este projeto tem como finalidade suprir a necessidade de controlar e gerenciar a entrega e posse das chaves do IFPI campus Angical referente
 aos servidores e alunos. 
 
 # 2. Posição
 ## 2.1 Oportunidade de Negócios
-A forma como se dá o controle e gestão da vida acadêmica dos docentes, principalmente nas escolas públicas, não se adequa às necessidades das coordenações. Isso ocorre devido a um controle rudimentar e, em alguns casos, ineficiente em manter os dados relacionados e informar os responsáveis.
-
-Nosso projeto visa solucionar este problema por meio da informatização do sistema de identificação dos alunos e notificação dos pais.
-2.2 Instrução do problema
+Sei que é difícil as vezes saber com quem está as chaves de uma sala, quando várias pessoas tem acesso a elas, algumas pessoas com acesso até mesmo ilegal, e para resolver esse problema temos uma solução:
+Nosso projeto tem como principal foco resolver problemas de monitoramentos de chaves, tornando fácil saber quem pegou, e com quem está as chaves de salas, lab's,etc..
+Nosso projeto visa solucionar este problema por meio da informatização do sistema de identificação dos usuários atuais das chaves.
 
 ## 2.2 Instrução do problema
 
@@ -22,22 +21,22 @@ Nosso projeto visa solucionar este problema por meio da informatização do sist
 
 ## 2.3 Instruções de posição do produto
 
-|Pára | o corpo docente e responsáveis |
+|Para | usuários da aplicação feita pelos alunos do IFPI C.A  |
 |----------------|----------|
-|**That**|atualização de uma ferramenta para o controle da vida acadêmica dos alunos|
-|**o(a)**|Escola X é uma aplicação web|
-|**That**|faz o controle e informatiza a vida acadêmica dos alunos mantendo os responsáveis ​​conscientes e aumentando o controle da direção|
-|**diferente fazer**| método tradicional feito manualmente e do aplicativo Acadêmico Total Pais e Filhos |
+|**que**|necessitam de uma ferramenta para o controle e monitoramento de chaves |
+|**o(a)**|Quiz é uma aplicação web|
+|**que**|faz o controle e informatiza o controle de chaves mantendo os responsáveis ​​conscientes e aumentando o controle dos responsáveis pelas chaves|
+|**diferente do**| método tradicional feito manualmente |
 |**nosso produto**| é uma alternativa gratuita e funcional para o problema existente. |
 
 # 3 Descrições da parte interessada
-##3.1 Resumo da parte interessada
+## 3.1 Resumo da parte interessada
 
 |Nome | Descrição | Responsabilidade |
 |----------------|----------|----------------|
 |**Equipe de desenvolvimento**|Estudantes do instituto federal do piauí campus angical IFPI.|Desenvolver e implementar o software. |
 |**Equipe de Gestão de Projeto**|Estudantes do instituto federal do piauí campus angical IFPI.| Gerir o desenvolvimento da aplicação e identificando o problema e apontando caminhos e soluções. ||
-|**Usuários**|Servidores e alunos do IFPI. |receber e entregar as chaves com o monitoramento da aplicação. |
+|**Usuários**|Servidores e alunos do IFPI. |monitorar as chaves com ajuda da aplicação. |
 
 ## 3.2 Principais necessidades da parte interessada
 |Necessidade|Prioridade|Interesses|Solução atual|Proposta de solução|
@@ -47,4 +46,4 @@ Nosso projeto visa solucionar este problema por meio da informatização do sist
 
 # 4 Visão geral do produto
 ## 4.1 Perspectiva do Produto
-O sistema registrará os usuários em um banco de dados, e colocar como regra restrições de tipos de usuários para haja controle e somente pessoas autorizadas possam ter acesso ao sistema e chaves, para que assim, possamos saber com quem está as chaves e se esse portador das chaves tem autorização para usa-las ou não, trazendo assim segurança, monitoramento, etc..
+O sistema registrará os usuários em um banco de dados, e colocará como regra restrições de tipos de usuários para haja controle e somente pessoas autorizadas possam ter acesso ao sistema e chaves, para que assim, possamos saber com quem está as chaves e se esse portador das chaves tem autorização para usa-las ou não, trazendo assim segurança, monitoramento, etc..
