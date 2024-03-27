@@ -1,6 +1,6 @@
 ## 1. Introdução
 ## 1.1 Propósito
-Este documento tem como objetivo definir e organizar as características sobre o desenvolvimento do controle das chaves do IFPI.
+Este documento tem como objetivo definir e organizar as características sobre o desenvolvimento do controle das chaves do IFPI C.A.
 ## 1.2 Escopo do projeto
 Este projeto tem como finalidade suprir a necessidade de controlar e gerenciar a entrega e posse das chaves do IFPI campus Angical referente
 aos servidores e alunos. 
