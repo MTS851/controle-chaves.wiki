@@ -37,5 +37,5 @@ Nosso projeto visa solucionar este problema por meio da informatização do sist
 |----------------|----------|----------------|
 |**Equipe de desenvolvimento**|Estudantes do instituto federal do piauí campus angical IFPI.|Desenvolver e implementar o software. |
 |**Equipe de Gestão de Projeto**|Estudantes do instituto federal do piauí campus angical IFPI.| Gerir o desenvolvimento da aplicação e identificando o problema e apontando caminhos e soluções. ||
-|**Usuários**|Servidores e alunos do IFPI. |
+|**Usuários**|Servidores e alunos do IFPI. |receber e entregar as chaves com o monitoramento da aplicação. |
 
