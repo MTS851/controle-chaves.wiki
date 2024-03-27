@@ -44,3 +44,7 @@ Nosso projeto visa solucionar este problema por meio da informatização do sist
 |----------------|----------|----------------|----------------|----------------|
 |Resolver o problema de controle das chaves| Alta| Manter o controle diário de quem pegou e com quem está as chaves. |Método manual e ineficiente onde não temos controle sobre o paradeiro das chaves e quem é o portador delas. | desenvolver uma aplicação para monitorar o paradeiro das chaves, e quem são os seus portadores até então.
 |Monitorar em tempo real as chaves e seus portadores| Alta| saber com quem está as chaves das salas|perguntar de boca em baco "onde está as chaves" e ir até a guarita para buscar informações das chaves ou pega-las lá mesmo| criar uma aplicação que diga exatamente com quem está as chaves dos lab's|
+
+# 4 Visão geral do produto
+## 4.1 Perspectiva do Produto
+O sistema registrará os usuários em um banco de dados, e colocar como regra restrições de tipos de usuários para haja controle e somente pessoas autorizadas possam ter acesso ao sistema e chaves, para que assim, possamos saber com quem está as chaves e se esse portador das chaves tem autorização para usa-las ou não, trazendo assim segurança, monitoramento, etc..
