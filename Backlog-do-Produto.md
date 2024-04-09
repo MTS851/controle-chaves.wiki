@@ -2,4 +2,5 @@
 |Identificador|História|Pontuação|
 |-------------|--------|---------|
 |US01|Como professor,gostaria de pesquisar com quem está com a chave e visualizar o nome do servidor.
-|US02|Como professor, gostaria de autorizar a entrega de uma chave e 
+|US02|Como professor, gostaria de autorizar a entrega de uma chave e ter uma confirmação que a autorização foi realizada.
+|US03|Como professor, gostaria de ver todos as autorizações que já realizei e ver uma tabela com essas informações.
